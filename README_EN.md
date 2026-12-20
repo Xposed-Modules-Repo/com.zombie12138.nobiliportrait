@@ -26,8 +26,8 @@ Before installing, make sure your Android device is rooted and has a framework c
 
 Bilibili version compatibility:
 
-- Standard app `tv.danmaku.bili`: tested with 8.60.0 and 8.97.0.
-- Other 8.x versions: may work, but have not been tested individually.
+- Standard app `tv.danmaku.bili`: tested with 8.60.0, 8.97.0, 8.99.0, 9.13.0 and 9.24.0.
+- Other versions: may work, but have not been tested individually.
 - International app `com.bilibili.app.in`: included in the default scope, but not yet tested.
 
 Installation steps:
